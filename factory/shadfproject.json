@@ -1,0 +1,15 @@
+{
+	"name": "shadfproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6adfa2f0-ad0e-44aa-9044-f522dc2d08f2",
+		"tenantId": "533a018d-e26c-49a0-a2e1-48d9a283f633"
+	}
+}
